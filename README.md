@@ -1,0 +1,1 @@
+This is a simple app to use - Open your browser e.g. Chrome Browser - navigate to YouTube - select a short video - open this YT Shorts Auto_scroller App - set the numerical up/down value for the average timing of each video - about 60 seconds in many cases - Press Start and click on the video to focus the browser window within 6 seconds - Enjoy
